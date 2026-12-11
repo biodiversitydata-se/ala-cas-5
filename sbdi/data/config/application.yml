@@ -43,6 +43,7 @@ cas:
       allowOriginPatterns:
         - http://localhost:*
         - https://*.biodiversitydata.se
+        - https://*.sbdi.se
   jdbc:
     showSql: false
   audit:
@@ -205,7 +206,7 @@ ala:
       enableRequestExtraAttributes: true
       enableUpdateLegacyPasswords: true
   skin:
-    baseUrl: https://bioatlas.biodiversitydata.se
+    baseUrl: https://sbdi.se
     termsUrl: https://docs.biodiversitydata.se/sbdi-data/sbdi-atlas-terms-of-use/
     uiVersion: 2
     headerFooterUrl: https://bioatlas.biodiversitydata.se/
